@@ -40,7 +40,7 @@ Sr. Software Engineer with experience building enterprise-scale web applications
 
 ## Experience 💼
 
-Currently working as a <b><i>Software Engineer @ Spectrio </i></b>
+Currently working as a <b><i>Sr. Software Engineer @ Spectrio </i></b>
 
 I have previously worked as:
 
