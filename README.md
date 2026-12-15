@@ -14,7 +14,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=24&duration=2000&pause=200&color=EDAE49&vCenter=true&width=650&height=60&lines=Software+Engineer;Full+Stack+Developer;Certified+Generative+AI+Engineer)
 
-Software Engineer with experience building enterprise-scale web applications, Generative AI systems, Retrieval-Augmented Generation (RAG) pipelines, and cloud-native solutions. Passionate about creating intelligent software that delivers measurable business impact.
+Sr. Software Engineer with experience building enterprise-scale web applications, Generative AI systems, Retrieval-Augmented Generation (RAG) pipelines, and cloud-native solutions. Passionate about creating intelligent software that delivers measurable business impact.
 
 <a href="https://www.linkedin.com/in/rupinmehra/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
